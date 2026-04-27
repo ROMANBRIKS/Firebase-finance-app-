@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "Professional user avatar",
+      "imageUrl": "https://picsum.photos/seed/42/200/200",
+      "imageHint": "professional person"
+    }
+  ]
+}
